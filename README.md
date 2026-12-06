@@ -6,7 +6,7 @@ that didn't survive contact with the data.
 <!-- WATER:START -->
 ![Water temperature near Manchester, Puget Sound](assets/water-banner.svg)
 
-`11.8 °C` in the water off Manchester, Puget Sound, Dec 5 14:00 local, via NOAA CO-OPS Tacoma, WA.
+`11.7 °C` in the water off Manchester, Puget Sound, Dec 6 14:06 local, via NOAA CO-OPS Tacoma, WA.
 <!-- WATER:END -->
 
 That number is real, and it's a decent indicator of where I am. If I've gone
