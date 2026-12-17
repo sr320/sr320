@@ -20,6 +20,10 @@ finally behaves, or a bag of oysters that didn't — gets written up here.
 
 <!-- NOTEBOOK:START -->
 
+**[What Sequence Data Is on Gannet](https://sr320.github.io/tumbling-oysters/posts/103-gannet-datasets/)**  
+Several projects are now staging reads on gannet, so here is one list of what is there. This is a snapshot from the morning of December 17, 2026…  
+<sub>Dec 17, 2026 · Genomics · Computing</sub>
+
 **[Screening Public Sea Star Data for Vibrio pectenicida](https://sr320.github.io/tumbling-oysters/posts/100-sswd-sra-screen/)**  
 Now that *Vibrio pectenicida* FHCF-3 has been named as a causative agent of sea star wasting disease (Prentice et al. 2025), is there enough public…  
 <sub>Nov 28, 2026 · Genomics · Computing</sub>
@@ -27,10 +31,6 @@ Now that *Vibrio pectenicida* FHCF-3 has been named as a causative agent of sea 
 **[Sea Louse x Salmon Co-folding, Round 2](https://sr320.github.io/tumbling-oysters/posts/101-caligus-ppi-v2/)**  
 Round 2 of the *Caligus rogercresseyi* x *Salmo salar* structural interaction screen: 12,451 co-folding runs plus an 856-run seed-replication pass…  
 <sub>Nov 28, 2026 · Genomics · Computing</sub>
-
-**[Co-folding the Sea Louse Secretome Against the Salmon Skin Interface](https://sr320.github.io/tumbling-oysters/posts/99-caligus-salmon-ppi/)**  
-An end-to-end attempt to predict which *Caligus rogercresseyi* secreted proteins contact which *Salmo salar* proteins at the skin, mucus and blood…  
-<sub>Nov 25, 2026 · Genomics · Computing</sub>
 
 <sub>Latest from [Tumbling Oysters](https://sr320.github.io/tumbling-oysters/) · refreshed daily by GitHub Actions</sub>
 <!-- NOTEBOOK:END -->
